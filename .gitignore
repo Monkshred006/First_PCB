@@ -1,4 +1,16 @@
+# KiCad local settings, editor locks and backups
 *.kicad_prl
 *.lck
+~*
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.tmp
 *-backups/
+*backup-*/
 .history/
+fp-info-cache
+.DS_Store
+Thumbs.db
+

@@ -1,0 +1,8 @@
+"Reference","Quantity","Value","Footprint"
+"C1","1","100 nF","Capacitor_SMD:C_0805_2012Metric"
+"D1","1","LED","LED_SMD:LED_0805_2012Metric"
+"J1","1","1x6 Male Header","Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+"J2","1","1x6 Male Header","Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+"J3","1","Conn_01x02","Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Left"
+"R1","1","1k","Resistor_SMD:R_0805_2012Metric"
+"U1","1","SN74LS90N","Package_DIP:DIP-14_W7.62mm"
